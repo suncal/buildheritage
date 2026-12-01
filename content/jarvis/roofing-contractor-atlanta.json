@@ -1,0 +1,45 @@
+{
+ "path": "/roofing-contractor-atlanta/",
+ "title": "Roofing Contractor Atlanta",
+ "h1": "Roofing Contractor Atlanta",
+ "description": "Build Heritage provides licensed and insured roofing services in Atlanta. You can get a free, written, itemized quote and a response within one business",
+ "html": "<h1>Roofing Contractor Atlanta</h1>\n<p>Build Heritage provides licensed and insured roofing services in Atlanta. You can get a free, written, itemized quote and a response within one business day.</p>\n<h2>How a roof replacement works</h2>\n<ol><li>Fill out the quote form or email info@buildheritage.org.</li><li>We schedule a site visit, inspect the roof and note any hidden issues.</li><li>You receive a written, itemized estimate within one business day.</li><li>Approve the estimate, and we order materials and set a start date.</li><li>Our crew removes the old roof, installs new shingles or tiles, and cleans up.</li></ol>\n<h2>What you get and the cost range</h2>\n<ul><li>Full roof replacement covering removal, installation, and trim.</li><li>The 2026 cost guide (updated August 2026) shows typical residential projects run <b>$9,000‑$20,000</b>.</li><li>Hold back <b>10‑15 %</b> of the quoted amount for unexpected issues.</li></ul>\n<h2>Areas we serve</h2>\n<p>Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, Columbus.</p>\n<h2>FAQ</h2>\n<p><b>How quickly will I get a quote?</b> You will receive a written, itemized estimate within one business day of your request.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes, Build Heritage is licensed and insured to work in Georgia.</p>\n<p><b>What trades does Build Heritage handle?</b> We work in eight trades: Packing &amp; Moving, Painting, Drywall, Flooring &amp; Vinyl, Framing, Doors, Window &amp; Door Trim, Roofing &amp; Tiles.</p>\n<h2>Next step</h2>\n<p>Submit the free quote form or email info@buildheritage.org to start your roof replacement project.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly will I get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will receive a written, itemized estimate within one business day of your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Build Heritage is licensed and insured to work in Georgia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What trades does Build Heritage handle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We work in eight trades: Packing & Moving, Painting, Drywall, Flooring & Vinyl, Framing, Doors, Window & Door Trim, Roofing & Tiles."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "roofing contractor atlanta"
+ ],
+ "updated": "2026-12-01",
+ "draft_id": "d086d71af1",
+ "source": "seo"
+}

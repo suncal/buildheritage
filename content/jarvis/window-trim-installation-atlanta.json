@@ -1,0 +1,45 @@
+{
+ "path": "/window-trim-installation-atlanta/",
+ "title": "Window Trim Installation Atlanta",
+ "h1": "Window Trim Installation Atlanta",
+ "description": "Build Heritage installs window trim in Atlanta. You’ll get a free, written, itemized quote within one business day and can schedule the work with a",
+ "html": "<h1>Window Trim Installation Atlanta</h1>\n<p>Build Heritage installs window trim in Atlanta. You’ll get a free, written, itemized quote within one business day and can schedule the work with a licensed and insured Georgia contractor.</p>\n<h2>How the installation works for your Atlanta home</h2>\n<ol><li>Fill out the quote form or email info@buildheritage.org.</li><li>A specialist reviews your request and replies within one business day with a detailed estimate.</li><li>You approve the quote, and the crew arrives on the agreed date with all needed materials.</li><li>The team removes old trim, prepares the opening, and installs new trim to a finished look.</li><li>You receive a final invoice that matches the original estimate.</li></ol>\n<h2>What you get</h2>\n<ul><li>Professional installation of window and door trim (one of our eight trades).</li><li>Materials and labor listed separately in the quote.</li><li>A recommendation to hold back 10‑15 % of the quoted amount for any hidden issues that may arise, as advised in our 2026 cost guide.</li></ul>\n<h2>FAQ</h2>\n<p><b>How quickly can I get a quote?</b> You will receive a written, itemized quote within one business day after you contact us.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes, Build Heritage is licensed and insured in Georgia.</p>\n<p><b>Do you work in other Atlanta area cities?</b> We serve Atlanta and surrounding areas including Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<p><b>What if I need additional work like painting or flooring?</b> We also handle painting, drywall, flooring, framing, doors, and roofing. You can explore each service on its own page.</p>\n<p><b>Is the quote final?</b> The quote is itemized and fixed for the described work. We advise reserving 10‑15 % of the total for unexpected conditions, as noted in our cost guide.</p>\n<p><b>Do you provide a written contract?</b> All quotes are provided in writing and can be turned into a contract upon your approval.</p>\n<p>---</p>\n<p>Ready to start? <b><a href=\"/itemized-contractor-quote-atlanta/\">Request your free window trim installation quote for Atlanta</a></b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly can I get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will receive a written, itemized quote within one business day after you contact us."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Build Heritage is licensed and insured in Georgia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you work in other Atlanta area cities?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We serve Atlanta and surrounding areas including Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "window trim installation atlanta"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "d35e323612",
+ "source": "seo"
+}

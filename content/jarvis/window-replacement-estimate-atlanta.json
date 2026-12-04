@@ -2,8 +2,8 @@
  "path": "/window-replacement-estimate-atlanta/",
  "title": "Window Replacement Estimate Atlanta",
  "h1": "Window Replacement Estimate Atlanta",
- "description": "You're looking for a reliable contractor to replace your windows in Atlanta, and you want a clear estimate for the job. On this site, you can get a free,",
- "html": "<h1>Window Replacement Estimate Atlanta</h1>\n<p>You're looking for a reliable contractor to replace your windows in Atlanta, and you want a clear estimate for the job. On this site, you can get a free, written, and itemized quote for window replacement, and our team will respond within one business day.</p>\n<h2>How Window Replacement Works with Build Heritage</h2>\n<p>We serve the entire metro Atlanta area, including cities like Marietta, Alpharetta, and Roswell. Our team includes trades such as Window &amp; Door Trim.</p>\n<h2>What You Get and What It Costs</h2>\n<p>Our 2026 cost guide, updated in August 2026, provides ranges for various services, including whole-home interior repaint ($3,000-$8,000) and full roof replacement ($9,000-$20,000). We offer eight trades, including doors, framing, and roofing.</p>\n<h2>About Build Heritage</h2>\n<p>We are licensed and insured in Georgia. We provide services in metro Atlanta and Georgia, including areas like Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<h2>FAQ</h2>\n<p><b>What areas do you serve?</b> We serve metro Atlanta and Georgia, including cities like Atlanta, Marietta, and Alpharetta. <b>How do I get a quote?</b> You can contact us at info@buildheritage.org or use the quote form on our site. <b>What's included in the quote?</b> Our quotes are written and itemized, so you'll know exactly what you're paying for.</p>\n<p>To get started with your window replacement project, <a href=\"/itemized-contractor-quote-atlanta/\">get your itemized quote now</a></p>",
+ "description": "Build Heritage gives you a free, written, itemized estimate for window replacement in Atlanta. Submit the quote form or email us and you’ll get a response",
+ "html": "<h1>Window Replacement Estimate Atlanta</h1>\n<p>Build Heritage gives you a free, written, itemized estimate for window replacement in Atlanta. Submit the quote form or email us and you’ll get a response within one business day.</p>\n<h2>How to get your estimate</h2>\n<ol><li>Go to the <b>Itemized Contractor Quote</b> page for Atlanta: <a href=\"https://buildheritage.org/itemized-contractor-quote-atlanta/\">/itemized-contractor-quote-atlanta/</a></li><li>Fill in your address, window count, and any special requests.</li><li>Submit the form or send an email to <b>info@buildheritage.org</b>.</li><li>We review the details and send you a written estimate the next business day.</li></ol>\n<h2>What you receive</h2>\n<ul><li>A PDF that lists labor, materials, and disposal for each window.</li><li>Cost guidance from the 2026 cost guide: a whole‑home interior replacement can range from <b>$3,000‑$8,000</b>.</li><li>The guide advises holding back <b>10‑15%</b> of the quoted amount for any hidden issues that may arise during work.</li></ul>\n<h2>FAQ</h2>\n<p><b>How long does the estimate take?</b> We respond within one business day after you submit the form or email.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes. Build Heritage is licensed and insured in Georgia.</p>\n<p><b>What areas do you cover for window replacement?</b> We serve Atlanta and surrounding metro areas such as Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<p><b>What if I need additional work after the windows are installed?</b> Our eight trades—Packing &amp; Moving, Painting, Drywall, Flooring &amp; Vinyl, Framing, Doors, Window &amp; Door Trim, Roofing &amp; Tiles—allow us to coordinate any follow‑up work you need.</p>\n<p><b>Can I request a specific brand or style of window?</b> Yes. Include your preferences in the quote form and we’ll factor them into the estimate.</p>\n<h2>Next step</h2>\n<p><a href=\"/itemized-contractor-quote-atlanta/\">Get your free window replacement estimate for Atlanta now</a></p>",
  "ld": [
   {
    "@context": "https://schema.org",
@@ -11,26 +11,26 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "What areas do you serve?",
+     "name": "How long does the estimate take?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We serve metro Atlanta and Georgia, including cities like Atlanta, Marietta, and Alpharetta."
+      "text": "We respond within one business day after you submit the form or email."
      }
     },
     {
      "@type": "Question",
-     "name": "How do I get a quote?",
+     "name": "Are you licensed and insured in Georgia?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "You can contact us at info@buildheritage.org or use the quote form on our site."
+      "text": "Yes. Build Heritage is licensed and insured in Georgia."
      }
     },
     {
      "@type": "Question",
-     "name": "What's included in the quote?",
+     "name": "What areas do you cover for window replacement?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Our quotes are written and itemized, so you'll know exactly what you're paying for."
+      "text": "We serve Atlanta and surrounding metro areas such as Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus."
      }
     }
    ]
@@ -39,7 +39,7 @@
  "keywords": [
   "window replacement estimate atlanta"
  ],
- "updated": "2026-11-04",
+ "updated": "2026-12-04",
  "draft_id": "d44757e2fa",
  "source": "seo"
 }

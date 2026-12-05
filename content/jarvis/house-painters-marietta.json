@@ -2,8 +2,8 @@
  "path": "/house-painters-marietta/",
  "title": "House Painters Marietta",
  "h1": "House Painters Marietta",
- "description": "You’re looking for a reliable painter in Marietta. Build Heritage gives free, written, itemized quotes and replies within one business day.",
- "html": "<h1>House Painters Marietta</h1>\n<p>You’re looking for a reliable painter in Marietta. Build Heritage gives free, written, itemized quotes and replies within one business day.</p>\n<h2>How a Marietta painting project starts</h2>\n<ol><li><b>Request a quote</b> – Fill out the online form or email info@buildheritage.org.</li><li><b>We review your details</b> – We note surface type, size, and any special requests.</li><li><b>You receive a written, itemized quote</b> – Delivered within one business day.</li><li><b>Schedule the work</b> – Pick a date that fits your calendar.</li><li><b>We paint your home</b> – Using quality materials and skilled labor.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Eight trades</b>: Painting, drywall, flooring &amp; vinyl, framing, doors, window &amp; door trim, roofing &amp; tiles, packing &amp; moving.</li><li><b>Licensed and insured in Georgia</b>.</li><li><b>Cost guide</b> (updated August 2026):</li><li>Full roof replacement: $9,000–$20,000</li><li>Whole‑home interior repaint: $3,000–$8,000</li><li><b>Hold back 10‑15%</b> on top of the quote for hidden issues.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do you paint residential homes?</b> Yes, we serve residential properties in Marietta and the surrounding metro Atlanta area.</p>\n<p><b>What areas do you cover?</b> We work in Marietta, Atlanta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<p><b>How long does it take to get a quote?</b> We reply within one business day.</p>\n<p><a href=\"https://buildheritage.org/itemized-contractor-quote-atlanta/\">Get your free painting quote for Marietta</a></p>",
+ "description": "Yes, Build Heritage provides residential interior painting in Marietta. Get a free, written, itemized quote within one business day and schedule the work",
+ "html": "<h1>House Painters Marietta</h1>\n<p>Yes, Build Heritage provides residential interior painting in Marietta. Get a free, written, itemized quote within one business day and schedule the work with a licensed and insured Georgia contractor.</p>\n<h2>How a Marietta homeowner gets a fresh paint job</h2>\n<ol><li>Fill out the quote form or email info@buildheritage.org.</li><li>Receive a detailed quote the next business day, showing labor, materials and prep work.</li><li>Approve the quote (add 10‑15 % for possible hidden issues).</li><li>Our crew arrives, prepares surfaces, tapes, and applies paint according to the plan.</li><li>Final walk‑through confirms the finished rooms meet your expectations.</li></ol>\n<h2>What you receive and the cost range</h2>\n<ul><li>Full‑home interior repaint: <b>$3,000‑$8,000</b> (see the 2026 cost guide).</li><li>Itemized breakdown of surface prep, priming, paint, and cleanup.</li><li>Work performed by one of our eight trades, specifically the Painting team.</li><li>Licensed and insured in Georgia, serving Marietta and surrounding metro areas.</li></ul>\n<h2>FAQ</h2>\n<p><b>How long does it take to get a quote?</b> We respond with a written, itemized quote within one business day of your request.</p>\n<p><b>Do I need to pay anything before the work starts?</b> No. The quote is free. You only pay after the work is completed to your satisfaction.</p>\n<p><b>What if hidden problems are found after work begins?</b> The cost guide recommends holding back 10‑15 % of the quoted amount to cover any unexpected issues.</p>\n<p><a href=\"/itemized-contractor-quote-atlanta/\">Request your free Marietta painting quote now</a></p>",
  "ld": [
   {
    "@context": "https://schema.org",
@@ -11,26 +11,26 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Do you paint residential homes?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, we serve residential properties in Marietta and the surrounding metro Atlanta area."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What areas do you cover?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We work in Marietta, Atlanta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "How long does it take to get a quote?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We reply within one business day."
+      "text": "We respond with a written, itemized quote within one business day of your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to pay anything before the work starts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The quote is free. You only pay after the work is completed to your satisfaction."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if hidden problems are found after work begins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cost guide recommends holding back 10‑15 % of the quoted amount to cover any unexpected issues."
      }
     }
    ]
@@ -39,7 +39,7 @@
  "keywords": [
   "house painters marietta"
  ],
- "updated": "2026-11-05",
+ "updated": "2026-12-05",
  "draft_id": "d08e197b96",
  "source": "seo"
 }

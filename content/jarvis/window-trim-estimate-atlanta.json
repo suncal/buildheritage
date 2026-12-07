@@ -1,0 +1,46 @@
+{
+ "path": "/window-trim-estimate-atlanta/",
+ "title": "Window Trim Estimate Atlanta",
+ "h1": "Window Trim Estimate Atlanta",
+ "description": "You can get a free, written and itemized estimate for window trim work in Atlanta within one business day. Just fill out the quote form or",
+ "html": "<h1>Window Trim Estimate Atlanta</h1>\n<p>You can get a free, written and itemized estimate for window trim work in Atlanta within one business day. Just fill out the quote form or email info@buildheritage.org and we’ll send the details back promptly.</p>\n<h2>How to request your estimate</h2>\n<ol><li>Open the quote form for Atlanta.</li><li>Enter your address, preferred trim style, and any photos you have.</li><li>Submit the form or email info@buildheritage.org.</li><li>Receive a written estimate that lists labor and material line items.</li></ol>\n<h2>What the estimate includes</h2>\n<ul><li>A detailed, itemized quote for the Window &amp; Door Trim trade, one of the eight trades we perform.</li><li>Clear cost breakdown so you can see each part of the job.</li><li>Guidance from our 2026 cost guide, which recommends holding back <b>10‑15 %</b> of the quoted amount for any hidden issues that may arise once work begins.</li><li>No charge to request the estimate.</li></ul>\n<h2>Areas we serve</h2>\n<p>Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, Columbus.</p>\n<h2>FAQ</h2>\n<p><b>How soon will I receive the estimate?</b> You will get the written, itemized estimate within one business day after we receive your form or email.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes, Build Heritage is licensed and insured in Georgia for the trades we perform.</p>\n<p><b>Can I request estimates for other trades at the same time?</b> Yes. You can ask for estimates for painting, drywall, flooring, framing, doors, or roofing along with your window trim request.</p>\n<h2>Next step</h2>\n<p>Submit your window trim request through the Atlanta quote form or email info@buildheritage.org to receive your free, itemized estimate.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How soon will I receive the estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will get the written, itemized estimate within one business day after we receive your form or email."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Build Heritage is licensed and insured in Georgia for the trades we perform."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I request estimates for other trades at the same time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can ask for estimates for painting, drywall, flooring, framing, doors, or roofing along with your window trim request."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "window trim estimate atlanta",
+  "window trim installation lawrenceville"
+ ],
+ "updated": "2026-12-07",
+ "draft_id": "d5f7cfe731",
+ "source": "seo"
+}

@@ -1,0 +1,45 @@
+{
+ "path": "/drywall-contractor-decatur/",
+ "title": "Drywall Contractor Decatur",
+ "h1": "Drywall Contractor Decatur",
+ "description": "Need drywall work in Decatur? Build Heritage delivers expert drywall services. We’re licensed and insured in Georgia and serve Decatur and the surrounding",
+ "html": "<h1>Drywall Contractor Decatur</h1>\n<p>Need drywall work in Decatur? Build Heritage delivers expert drywall services. We’re licensed and insured in Georgia and serve Decatur and the surrounding metro Atlanta area.</p>\n<h2>How we handle a drywall project in Decatur</h2>\n<ol><li><b>Request a free quote</b> – fill out the form or email info@buildheritage.org.</li><li><b>Receive an itemized, written estimate</b> within one business day.</li><li><b>Schedule the work</b> at a time that fits your calendar.</li><li><b>Our crew completes the drywall</b>—taping, mudding, sanding, and finishing—using only the best materials.</li><li><b>Final inspection</b> ensures the surface is smooth and ready for paint or other finishes.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Eight trades available</b>: Drywall, Painting, Flooring &amp; Vinyl, Framing, Doors, Window &amp; Door Trim, Roofing &amp; Tiles, Packing &amp; Moving.</li><li><b>Free, written, itemized quotes</b> with a response in one business day.</li><li><b>Cost guide (August 2026)</b>: full drywall replacement ranges are not listed, but you can view the guide for comparable services.</li><li><b>Hold back 10‑15 %</b> of the quoted amount for hidden issues, as advised in the cost guide.</li><li><b>Licensed and insured in Georgia</b> – peace of mind for every project.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do you serve only residential clients?</b> No. We work with property managers, apartments, HOAs, brokers, and investors across Decatur and metro Atlanta.</p>\n<p><b>What is the turnaround for a quote?</b> You’ll receive a written, itemized quote within one business day after you submit your request.</p>\n<p><b>Can you handle a full‑home drywall overhaul?</b> Yes. We can replace or repair drywall throughout your home or building, coordinating with other trades as needed.</p>\n<p>Ready to get started? <a href=\"https://buildheritage.org/itemized-contractor-quote-atlanta/\">Request a free drywall quote for Decatur</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do you serve only residential clients?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We work with property managers, apartments, HOAs, brokers, and investors across Decatur and metro Atlanta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the turnaround for a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You’ll receive a written, itemized quote within one business day after you submit your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you handle a full‑home drywall overhaul?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We can replace or repair drywall throughout your home or building, coordinating with other trades as needed."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "drywall contractor decatur"
+ ],
+ "updated": "2026-12-07",
+ "draft_id": "d4071289dd",
+ "source": "seo"
+}

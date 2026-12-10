@@ -1,0 +1,45 @@
+{
+ "path": "/packing-and-moving-quote-georgia/",
+ "title": "Packing and Moving Quote Georgia",
+ "h1": "Packing and Moving Quote Georgia",
+ "description": "You can receive a free, written and itemized packing and moving quote for residential projects in Georgia. Submit the form on this page or",
+ "html": "<h1>Packing and Moving Quote Georgia</h1>\n<p>You can receive a free, written and itemized packing and moving quote for residential projects in Georgia. Submit the form on this page or email info@buildheritage.org and you’ll hear back within one business day.</p>\n<h2>How to request your quote</h2>\n<ol><li>Fill out the online quote form or send your details by email.</li><li>Our licensed and insured team reviews the size of the move, distance and any special items.</li><li>Within one business day you receive a written quote that breaks down labor, materials and optional services.</li><li>You decide whether to proceed, adjust the scope, or ask for clarification.</li></ol>\n<h2>What the estimate includes</h2>\n<ul><li>A free, itemized estimate for packing and moving services.</li><li>Cost ranges from the 2026 guide to help you plan (for reference, full‑roof replacement $9,000‑$20,000, whole‑home interior repaint $3,000‑$8,000).</li><li>A recommendation to hold back 10‑15 % of the quoted amount for hidden issues.</li><li>Access to eight trades we cover: packing &amp; moving, painting, drywall, flooring &amp; vinyl, framing, doors, window &amp; door trim, roofing &amp; tiles.</li></ul>\n<h2>Service area</h2>\n<p>We serve metro Atlanta and other Georgia locations, including Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah and Columbus.</p>\n<h2>FAQ</h2>\n<p><b>How quickly will I receive the quote?</b> You will get a written, itemized quote within one business day of submitting your request.</p>\n<p><b>Is the quote really free?</b> Yes. There is no charge for the estimate, and it is delivered in writing with each line item detailed.</p>\n<p><b>Should I set aside extra money for unexpected issues?</b> The cost guide advises holding back 10‑15 % of the quoted amount to cover hidden issues that may arise.</p>\n<p>Ready to start? Submit the quote form or email <b>info@buildheritage.org</b> to get your free, written estimate today.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly will I receive the quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will get a written, itemized quote within one business day of submitting your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the quote really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. There is no charge for the estimate, and it is delivered in writing with each line item detailed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I set aside extra money for unexpected issues?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cost guide advises holding back 10‑15 % of the quoted amount to cover hidden issues that may arise."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "packing and moving quote georgia"
+ ],
+ "updated": "2026-12-10",
+ "draft_id": "d1cd599609",
+ "source": "seo"
+}

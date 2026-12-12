@@ -1,0 +1,45 @@
+{
+ "path": "/drywall-installation-quote-roxbury/",
+ "title": "Drywall Installation Quote",
+ "h1": "Drywall Installation Quote",
+ "description": "Get a free, written, itemized drywall quote for your home. You’ll receive the quote within one business day, so you know exactly what to expect.",
+ "html": "<h1>Drywall Installation Quote</h1>\n<p>Get a free, written, itemized drywall quote for your home. You’ll receive the quote within one business day, so you know exactly what to expect.</p>\n<h2>How the Quote Process Works</h2>\n<ol><li><b>Request a Quote</b> – Fill out the form on our site or email info@buildheritage.org.</li><li><b>Project Review</b> – We examine your drywall needs and may schedule a brief visit.</li><li><b>Written Quote</b> – You receive a detailed, itemized quote within one business day.</li><li><b>Decision</b> – Review the quote and let us know if you’d like to proceed.</li><li><b>Start Work</b> – Once approved, we schedule a start date and begin the drywall installation.</li></ol>\n<h2>What You Get</h2>\n<ul><li><b>Licensed and insured contractor</b> in Georgia.</li><li>Access to <b>8 trades</b> for future projects, including Drywall, Painting, Flooring &amp; Vinyl, Framing, Doors, Window &amp; Door Trim, Roofing &amp; Tiles, and Packing &amp; Moving.</li><li><b>Free, written, itemized quote</b> with no hidden fees.</li><li>Guidance to <b>hold back 10‑15 %</b> of the quoted amount for any hidden issues that may arise.</li></ul>\n<h2>FAQ</h2>\n<p><b>What is included in the drywall quote?</b> The quote lists every material, labor charge, and any additional services needed for your drywall installation.</p>\n<p><b>How quickly will I receive the quote?</b> You will get a written, itemized quote within one business day after submitting your request.</p>\n<p><b>Do you serve areas beyond Roxbury?</b> We operate in metro Atlanta and throughout Georgia, covering cities such as Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<p><b>What should I plan for unexpected costs?</b> Our cost guide recommends setting aside 10‑15 % of the quoted price to cover hidden issues that may appear during the project.</p>\n<p>Ready to start? <b>Submit your request</b> through the quote form or email info@buildheritage.org to get your free drywall installation quote today.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is included in the drywall quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The quote lists every material, labor charge, and any additional services needed for your drywall installation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly will I receive the quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will get a written, itemized quote within one business day after submitting your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you serve areas beyond Roxbury?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We operate in metro Atlanta and throughout Georgia, covering cities such as Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "drywall installation quote roxbury"
+ ],
+ "updated": "2026-12-12",
+ "draft_id": "d4004f5802",
+ "source": "seo"
+}

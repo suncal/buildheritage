@@ -1,0 +1,45 @@
+{
+ "path": "/framing-services-quote-athens/",
+ "title": "Framing Services Quote Athens",
+ "h1": "Framing Services Quote Athens",
+ "description": "Build Heritage offers framing services in Athens. Get a free, written and itemized quote within one business day by using the form or emailing us.",
+ "html": "<h1>Framing Services Quote Athens</h1>\n<p>Build Heritage offers framing services in Athens. Get a free, written and itemized quote within one business day by using the form or emailing us.</p>\n<h2>How to request your Athens framing quote</h2>\n<ol><li>Visit the <b>Framing Services</b> page: <a href=\"/services/framing.html\">/services/framing.html</a>.</li><li>Click the “Request a Quote” button to open the quote form.</li><li>Fill in your project details (size, scope, timeline).</li><li>Submit the form or email <b>info@buildheritage.org</b>.</li><li>You will receive a detailed quote the next business day.</li></ol>\n<h2>What you get and the cost guide limits</h2>\n<ul><li>A written, itemized estimate for framing work in Athens.</li><li>The estimate includes labor, materials, and disposal as applicable.</li><li>The 2026 cost guide lists typical framing projects between <b>$9,000‑$20,000</b>; exact pricing depends on your project specifics.</li><li>The guide recommends holding back <b>10‑15%</b> of the quoted amount for any hidden issues that may arise.</li></ul>\n<h2>FAQ</h2>\n<p><b>How quickly will I receive the quote?</b> You will get a written, itemized quote within one business day after submission.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes, Build Heritage is licensed and insured in Georgia.</p>\n<p><b>What areas do you serve for framing work?</b> We serve Athens and the surrounding metro area, including Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Augusta, Macon, Savannah, and Columbus.</p>\n<p><b>What trades are included in your services?</b> We handle eight trades: Packing &amp; Moving, Painting, Drywall, Flooring &amp; Vinyl, Framing, Doors, Window &amp; Door Trim, Roofing &amp; Tiles.</p>\n<p><b>What should I do after receiving the quote?</b> Review the itemized estimate, confirm the scope, and let us know you’d like to proceed.</p>\n<p><b>Where can I learn more about typical costs?</b> See the 2026 cost guide at <a href=\"/cost-guide.html\">/cost-guide.html</a> for ranges on framing and other services.</p>\n<p><a href=\"/services/framing.html\">Request your free framing quote for Athens now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly will I receive the quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will get a written, itemized quote within one business day after submission."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Build Heritage is licensed and insured in Georgia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What areas do you serve for framing work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We serve Athens and the surrounding metro area, including Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Augusta, Macon, Savannah, and Columbus."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "framing services quote athens"
+ ],
+ "updated": "2026-12-13",
+ "draft_id": "d61b16dba5",
+ "source": "seo"
+}

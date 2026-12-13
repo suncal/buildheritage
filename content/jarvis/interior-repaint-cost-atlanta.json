@@ -1,0 +1,45 @@
+{
+ "path": "/interior-repaint-cost-atlanta/",
+ "title": "Interior Repaint Cost Atlanta",
+ "h1": "Interior Repaint Cost Atlanta",
+ "description": "Build Heritage gives you a free, written, itemized quote for a whole‑home interior repaint in Atlanta. The estimate arrives within one business day, and",
+ "html": "<h1>Interior Repaint Cost Atlanta</h1>\n<p>Build Heritage gives you a free, written, itemized quote for a whole‑home interior repaint in Atlanta. The estimate arrives within one business day, and the price range is $3,000–$8,000 for an average residence.</p>\n<h2>How the project starts</h2>\n<ol><li>Complete the quote form or email info@buildheritage.org.</li><li>We send a written, itemized estimate within one business day.</li><li>After you approve the scope, we schedule the work.</li></ol>\n<h2>What the estimate covers</h2>\n<ul><li><b>Scope</b> – Walls, ceilings, and trim.</li><li><b>Price range</b> – $3,000–$8,000 (see the 2026 cost guide for details).</li><li><b>Holding back</b> – The guide recommends setting aside 10‑15 % of the quoted amount for hidden issues.</li><li><b>Trades involved</b> – Painting is one of our eight core trades.</li><li><b>Credentials</b> – Licensed and insured in Georgia.</li></ul>\n<h2>FAQ</h2>\n<p><b>How long does it take to get a quote?</b> We reply with a free, written, itemized quote within one business day of your request.</p>\n<p><b>Do you handle trim and doors with the paint job?</b> Our painting service includes trim. We can add doors or window‑door trim from our related trades if you need them.</p>\n<p><b>What if hidden damage is discovered after work starts?</b> The cost guide advises setting aside 10‑15 % of the quoted price for unexpected issues. Any extra work will be discussed and approved before proceeding.</p>\n<h2>Next step</h2>\n<p>Request your free interior repaint quote for Atlanta now by filling out the form or emailing info@buildheritage.org.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long does it take to get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We reply with a free, written, itemized quote within one business day of your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you handle trim and doors with the paint job?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our painting service includes trim. We can add doors or window‑door trim from our related trades if you need them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if hidden damage is discovered after work starts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cost guide advises setting aside 10‑15 % of the quoted price for unexpected issues. Any extra work will be discussed and approved before proceeding."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "interior repaint cost atlanta"
+ ],
+ "updated": "2026-12-13",
+ "draft_id": "d6f8367c6f",
+ "source": "seo"
+}

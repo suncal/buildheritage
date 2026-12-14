@@ -1,0 +1,45 @@
+{
+ "path": "/drywall-repair-estimate-kennesaw/",
+ "title": "Drywall Repair Estimate Kennesaw",
+ "h1": "Drywall Repair Estimate Kennesaw",
+ "description": "Build Heritage offers a free, written and itemized drywall repair estimate for homes in Kennesaw. You can request it through the online quote form or by",
+ "html": "<h1>Drywall Repair Estimate Kennesaw</h1>\n<p>Build Heritage offers a free, written and itemized drywall repair estimate for homes in Kennesaw. You can request it through the online quote form or by emailing info@buildheritage.org and expect a response within one business day.</p>\n<h2>How to request your estimate</h2>\n<ol><li>Go to the Drywall service page and click <b>Request a Quote</b>.</li><li>Complete the short form with your contact details and a brief description of the drywall issue.</li><li>Submit the form or email the same information to <b>info@buildheritage.org</b>.</li><li>Our licensed and insured team reviews the request and sends you a written estimate the next business day.</li></ol>\n<h2>What the estimate includes</h2>\n<ul><li>Itemized costs for labor, materials, and disposal related to the drywall repair.</li><li>Pricing guidance based on the 2026 cost guide, which lists typical interior work ranges such as whole‑home interior repaint $3,000‑$8,000.</li><li>A recommendation to hold back 10‑15 % of the quoted amount to cover any hidden issues that may arise once work begins.</li><li>Confirmation that the work is limited to the eight trades we serve, including drywall, framing, painting, flooring, doors, window &amp; door trim, roofing &amp; tiles, and packing &amp; moving.</li></ul>\n<h2>FAQ</h2>\n<p><b>How quickly will I receive the estimate?</b> You will get a written, itemized quote within one business day of submitting your request.</p>\n<p><b>Is there any cost to receive the estimate?</b> No. The estimate is free and provided in writing so you can compare it with other options.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes. Build Heritage is licensed and insured in Georgia and serves Kennesaw and the surrounding metro Atlanta area.</p>\n<h2>Next step</h2>\n<p>Submit your request through the quote form or email <b>info@buildheritage.org</b> to receive your free drywall repair estimate for Kennesaw.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly will I receive the estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will get a written, itemized quote within one business day of submitting your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there any cost to receive the estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The estimate is free and provided in writing so you can compare it with other options."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Build Heritage is licensed and insured in Georgia and serves Kennesaw and the surrounding metro Atlanta area."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "drywall repair estimate kennesaw"
+ ],
+ "updated": "2026-12-14",
+ "draft_id": "d6d6cba91b",
+ "source": "seo"
+}

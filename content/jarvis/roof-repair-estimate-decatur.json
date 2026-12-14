@@ -1,0 +1,45 @@
+{
+ "path": "/roof-repair-estimate-decatur/",
+ "title": "Roof Repair Estimate Decatur",
+ "h1": "Roof Repair Estimate Decatur",
+ "description": "Build Heritage gives you a free, written and itemized roof repair estimate for homes in Decatur. You’ll get the quote within one business day after you",
+ "html": "<h1>Roof Repair Estimate Decatur</h1>\n<p>Build Heritage gives you a free, written and itemized roof repair estimate for homes in Decatur. You’ll get the quote within one business day after you submit the form or email us.</p>\n<h2>How to request your estimate</h2>\n<ol><li>Open the quote form on our site or email info@buildheritage.org.</li><li>Enter your address, contact details, and a brief description of the roof issue.</li><li>Attach photos if you have them, then send the request.</li><li>Our licensed and insured team in Georgia reviews the information and replies with a PDF estimate the next business day.</li></ol>\n<h2>What the estimate includes</h2>\n<ul><li>Labor, material and permit costs broken down line‑by‑line.</li><li>Guidance from our 2026 cost guide, which lists a full roof replacement between <b>$9,000‑$20,000</b>.</li><li>A recommendation to hold back <b>10‑15 %</b> of the quoted amount for any hidden issues that may arise.</li><li>Coverage of the roofing‑related trades we offer, such as roofing, tiles and framing.</li></ul>\n<h2>FAQ</h2>\n<p><b>How soon will I receive the estimate?</b> You will receive a written, itemized quote within one business day of submitting your request.</p>\n<p><b>Is the estimate really free?</b> Yes, there is no charge and no obligation to proceed.</p>\n<p><b>Do you serve Decatur and nearby areas?</b> Build Heritage serves Decatur and many other Georgia cities, including Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, and more.</p>\n<h2>Next step</h2>\n<p>Submit your request now through the quote form or email info@buildheritage.org to get your free Decatur roof repair estimate.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How soon will I receive the estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will receive a written, itemized quote within one business day of submitting your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the estimate really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, there is no charge and no obligation to proceed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you serve Decatur and nearby areas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Build Heritage serves Decatur and many other Georgia cities, including Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, and more."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "roof repair estimate decatur"
+ ],
+ "updated": "2026-12-14",
+ "draft_id": "d3d7b8895c",
+ "source": "seo"
+}

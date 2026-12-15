@@ -1,0 +1,45 @@
+{
+ "path": "/packing-and-moving-cost-estimate-atlanta/",
+ "title": "Packing and Moving Cost Estimate Atlanta",
+ "h1": "Packing and Moving Cost Estimate Atlanta",
+ "description": "You can get a free, written, itemized estimate for packing and moving services in Atlanta. The estimate is ready within one business day.",
+ "html": "<h1>Packing and Moving Cost Estimate Atlanta</h1>\n<p>You can get a free, written, itemized estimate for packing and moving services in Atlanta. The estimate is ready within one business day.</p>\n<h2>How the estimate works</h2>\n<ol><li>Complete the quick form on our Packing &amp; Moving page.</li><li>Tell us the size of your home and the distance of the move.</li><li>Receive a detailed quote that lists every item and service.</li><li>Review the estimate and decide if you want to proceed.</li></ol>\n<h2>What you get</h2>\n<ul><li><b>Eight trades</b>: Packing &amp; Moving, Painting, Drywall, Flooring &amp; Vinyl, Framing, Doors, Window &amp; Door Trim, Roofing &amp; Tiles.</li><li><b>Free, written, itemized quote</b>.</li><li><b>Response within one business day</b>.</li><li><b>Licensed and insured in Georgia</b>.</li><li><b>Cost guide</b>: full roof replacement $9,000‑$20,000; whole‑home interior repaint $3,000‑$8,000.</li><li><b>Hold back 10‑15%</b> on top of a quote for hidden issues.</li></ul>\n<h2>FAQ</h2>\n<p><b>What areas do you cover?</b> We serve Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, Columbus.</p>\n<p><b>How do I get the estimate?</b> Use the quote form on our site or email us at info@buildheritage.org.</p>\n<p><b>What is included in the estimate?</b> The estimate lists every item and service for packing and moving, and it is written and itemized for your review.</p>\n<h2>Next step</h2>\n<p>Fill out the quote form on our Packing &amp; Moving page to receive your free estimate today.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What areas do you cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We serve Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, Columbus."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get the estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the quote form on our site or email us at info@buildheritage.org."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is included in the estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The estimate lists every item and service for packing and moving, and it is written and itemized for your review."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "packing and moving cost estimate atlanta"
+ ],
+ "updated": "2026-12-15",
+ "draft_id": "da4b2babe2",
+ "source": "seo"
+}

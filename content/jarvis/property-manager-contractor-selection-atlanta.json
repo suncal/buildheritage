@@ -1,0 +1,45 @@
+{
+ "path": "/property-manager-contractor-selection-atlanta/",
+ "title": "Property Manager Contractor Selection Atlanta",
+ "h1": "Property Manager Contractor Selection Atlanta",
+ "description": "If you’re a property manager in Atlanta, Build Heritage can supply the trades you need for multi‑unit projects. You’ll receive a free, written, itemized",
+ "html": "<h1>Property Manager Contractor Selection Atlanta</h1>\n<p>If you’re a property manager in Atlanta, Build Heritage can supply the trades you need for multi‑unit projects. You’ll receive a free, written, itemized quote within one business day.</p>\n<h2>How to get a quote for your project</h2>\n<ol><li>Go to the <b>Itemized Contractor Quote Atlanta</b> page and fill out the form.</li><li>Enter the address, number of units, and the trades you require—painting, drywall, flooring, framing, doors, window &amp; door trim, or roofing &amp; tiles.</li><li>Submit the form.</li><li>Build Heritage will reply with a PDF estimate in one business day.</li><li>Review the estimate, hold back 10‑15 % for hidden issues, and approve the scope.</li></ol>\n<h2>What you’ll receive</h2>\n<ul><li>A written, itemized quote for any of the eight trades: Packing &amp; Moving, Painting, Drywall, Flooring &amp; Vinyl, Framing, Doors, Window &amp; Door Trim, Roofing &amp; Tiles.</li><li>The cost guide (updated August 2026) lists typical ranges: whole‑home interior repaint $3,000‑$8,000; full roof replacement $9,000‑$20,000.</li><li>All work is performed by a team that is licensed and insured in Georgia.</li></ul>\n<h2>FAQ</h2>\n<p><b>How quickly will I get a quote?</b> You receive a written, itemized estimate within one business day after submitting the form.</p>\n<p><b>Do I need to pay anything to get the quote?</b> No. The quote is free and does not obligate you to any purchase.</p>\n<p><b>What should I budget for unexpected issues?</b> The cost guide recommends holding back 10‑15 % of the quoted amount for hidden problems.</p>\n<h2>Next step</h2>\n<p><a href=\"/itemized-contractor-quote-atlanta/\">Get your free itemized quote now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly will I get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You receive a written, itemized estimate within one business day after submitting the form."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to pay anything to get the quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The quote is free and does not obligate you to any purchase."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I budget for unexpected issues?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cost guide recommends holding back 10‑15 % of the quoted amount for hidden problems."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "property manager contractor selection atlanta"
+ ],
+ "updated": "2026-12-16",
+ "draft_id": "d10185677d",
+ "source": "seo"
+}

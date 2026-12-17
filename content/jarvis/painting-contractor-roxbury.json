@@ -1,0 +1,46 @@
+{
+ "path": "/painting-contractor-roxbury/",
+ "title": "Painting Contractor in Roxbury",
+ "h1": "Painting Contractor in Roxbury",
+ "description": "Build Heritage provides painting services for homes in Roxbury and the surrounding metro Atlanta area. You can receive a free, written and itemized quote",
+ "html": "<h1>Painting Contractor in Roxbury</h1>\n<p>Build Heritage provides painting services for homes in Roxbury and the surrounding metro Atlanta area. You can receive a free, written and itemized quote and hear back within one business day.</p>\n<h2>How a painting job works</h2>\n<ol><li>Submit the quote form or email info@buildheritage.org with your address and scope.</li><li>We schedule a site visit, confirm square footage and surface condition, and send a detailed estimate.</li><li>Once you approve, our licensed and insured painters prepare the rooms, protect furniture, and finish the job.</li><li>The job ends with a clean‑up and a final walk‑through to ensure the finish meets your expectations.</li></ol>\n<h2>What you get and the cost range</h2>\n<ul><li>Professional painting for walls, ceilings and trim.</li><li>Cost guide (August 2026) lists a whole‑home interior repaint at <b>$3,000‑$8,000</b>.</li><li>The estimate includes labor, materials, and disposal.</li><li>The guide recommends holding back <b>10‑15%</b> of the quoted amount for any hidden issues that may arise.</li></ul>\n<h2>FAQ</h2>\n<p><b>How long does it take to get a quote?</b> We respond with a written, itemized estimate within one business day of your request.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes, Build Heritage is licensed and insured in Georgia for all eight trades we perform, including painting.</p>\n<p><b>Do you handle trim and doors as part of the paint job?</b> We paint trim and doors as a separate service, listed under our “Doors” and “Window &amp; Door Trim” trades.</p>\n<p><b>What areas do you serve?</b> Our service area includes Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah and Columbus.</p>\n<p>Ready to start your painting project? <a href=\"/itemized-contractor-quote-atlanta/\">Request your free quote now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long does it take to get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We respond with a written, itemized estimate within one business day of your request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Build Heritage is licensed and insured in Georgia for all eight trades we perform, including painting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you handle trim and doors as part of the paint job?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We paint trim and doors as a separate service, listed under our “Doors” and “Window & Door Trim” trades."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "painting contractor roxbury",
+  "painting contractor athens"
+ ],
+ "updated": "2026-12-17",
+ "draft_id": "d5cdbb9b96",
+ "source": "seo"
+}

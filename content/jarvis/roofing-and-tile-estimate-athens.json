@@ -1,0 +1,45 @@
+{
+ "path": "/roofing-and-tile-estimate-athens/",
+ "title": "Roofing and Tile Estimate Athens",
+ "h1": "Roofing and Tile Estimate Athens",
+ "description": "You can get a free, written, itemized estimate for a roof or tile project in Athens. Submit the form or email info@buildheritage.org and we’ll reply",
+ "html": "<h1>Roofing and Tile Estimate Athens</h1>\n<p>You can get a free, written, itemized estimate for a roof or tile project in Athens. Submit the form or email info@buildheritage.org and we’ll reply within one business day.</p>\n<h2>How the estimate works</h2>\n<ol><li>Fill out the quote form or email us with details of your roof or tile job.</li><li>Our licensed and insured Georgia team reviews the information and contacts you within one business day.</li><li>You receive a written, itemized quote that includes material, labor, and a recommended 10‑15% hold‑back for hidden issues.</li></ol>\n<h2>What you get and the cost range</h2>\n<ul><li>A detailed estimate covering all eight trades we perform, including Roofing &amp; Tiles.</li><li>Cost guidance from our 2026 cost guide (updated August 2026): full roof replacement typically falls between <b>$9,000‑$20,000</b>.</li><li>No obligation to proceed; the quote is free.</li></ul>\n<h2>FAQ</h2>\n<p><b>How long does it take to receive the estimate?</b> We respond within one business day after you submit the request.</p>\n<p><b>Do you handle other work besides roofing?</b> Yes. Our eight trades also cover packing &amp; moving, painting, drywall, flooring &amp; vinyl, framing, doors, and window &amp; door trim.</p>\n<p><b>What should I budget for unexpected issues?</b> The cost guide advises holding back 10‑15% of the quoted amount for hidden problems that may arise.</p>\n<p><a href=\"/itemized-contractor-quote-atlanta/\">Get your free roofing and tile estimate for Athens now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long does it take to receive the estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We respond within one business day after you submit the request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you handle other work besides roofing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Our eight trades also cover packing & moving, painting, drywall, flooring & vinyl, framing, doors, and window & door trim."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I budget for unexpected issues?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cost guide advises holding back 10‑15% of the quoted amount for hidden problems that may arise."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "roofing and tile estimate athens"
+ ],
+ "updated": "2026-12-18",
+ "draft_id": "d2806d3101",
+ "source": "seo"
+}

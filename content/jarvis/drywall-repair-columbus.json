@@ -1,0 +1,45 @@
+{
+ "path": "/drywall-repair-columbus/",
+ "title": "Drywall Repair Columbus",
+ "h1": "Drywall Repair Columbus",
+ "description": "Build Heritage can repair drywall in Columbus, GA. Get a free, written and itemized quote and hear back within one business day.",
+ "html": "<h1>Drywall Repair Columbus</h1>\n<p>Build Heritage can repair drywall in Columbus, GA. Get a free, written and itemized quote and hear back within one business day.</p>\n<h2>How the repair process works</h2>\n<ol><li>Fill out the quote form or email info@buildheritage.org.</li><li>Our licensed and insured team visits, assesses the damage, and sends a detailed estimate.</li><li>We schedule the repair, complete the work, and clean up, leaving a smooth surface ready for paint.</li></ol>\n<h2>What you receive</h2>\n<ul><li>Professional drywall repair from one of our eight trades.</li><li>Advice to hold back 10‑15% of the quoted amount for any hidden issues.</li></ul>\n<h2>FAQ</h2>\n<p><b>How quickly can I get a quote?</b> You will receive a written, itemized quote within one business day of contacting us.</p>\n<p><b>Do you work in other parts of Georgia?</b> Yes, we serve Columbus and the surrounding metro Atlanta area, including Atlanta, Marietta, Alpharetta, Roswell, and more. See our full list of service areas.</p>\n<p><b>What if I need multiple trades for the same project?</b> We can coordinate any combination of our eight trades—drywall, painting, flooring, framing, doors, window‑door trim, roofing, and packing &amp; moving—under a single quote.</p>\n<p><a href=\"/itemized-contractor-quote-atlanta/\">Request your free drywall repair quote for Columbus</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly can I get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will receive a written, itemized quote within one business day of contacting us."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you work in other parts of Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, we serve Columbus and the surrounding metro Atlanta area, including Atlanta, Marietta, Alpharetta, Roswell, and more. See our full list of service areas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need multiple trades for the same project?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We can coordinate any combination of our eight trades—drywall, painting, flooring, framing, doors, window‑door trim, roofing, and packing & moving—under a single quote."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "drywall repair columbus"
+ ],
+ "updated": "2026-12-19",
+ "draft_id": "d38aa7ef49",
+ "source": "seo"
+}

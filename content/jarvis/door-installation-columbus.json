@@ -1,0 +1,45 @@
+{
+ "path": "/door-installation-columbus/",
+ "title": "Door Installation Columbus",
+ "h1": "Door Installation Columbus",
+ "description": "You can request a free, written and itemized quote for a door installation in Columbus, GA and receive a response within one business day.",
+ "html": "<h1>Door Installation Columbus</h1>\n<p>You can request a free, written and itemized quote for a door installation in Columbus, GA and receive a response within one business day.</p>\n<h2>How to start your door project</h2>\n<ol><li>Fill out the quote form or email info@buildheritage.org with the door type and location.</li><li>Our team reviews the information and sends a written, itemized estimate the next business day.</li><li>Once you approve the quote, we arrange a convenient time to install the door.</li></ol>\n<h2>What you receive</h2>\n<ul><li><b>Service scope:</b> Door installation is one of our eight trades.</li><li><b>Cost guidance:</b> The 2026 cost guide recommends holding back 10‑15 % of the quoted amount for any hidden issues that may arise.</li><li><b>Credentials:</b> Build Heritage is licensed and insured in Georgia.</li></ul>\n<h2>Service area</h2>\n<p>We serve Columbus and the broader Georgia market, including Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<h2>FAQ</h2>\n<p><b>How fast will I get a quote?</b> You will receive a written, itemized quote within one business day after submitting the form or email.</p>\n<p><b>Are you licensed and insured in Georgia?</b> Yes. Build Heritage is licensed and insured for all the trades we perform, including door installation.</p>\n<p><b>Do you handle other home‑service trades?</b> We also work in packing &amp; moving, painting, drywall, flooring &amp; vinyl, framing, window &amp; door trim, and roofing &amp; tiles.</p>\n<p>---</p>\n<p>Ready to move forward? <b><a href=\"/itemized-contractor-quote-atlanta/\">Request your free door installation quote</a></b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How fast will I get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will receive a written, itemized quote within one business day after submitting the form or email."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are you licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Build Heritage is licensed and insured for all the trades we perform, including door installation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you handle other home‑service trades?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We also work in packing & moving, painting, drywall, flooring & vinyl, framing, window & door trim, and roofing & tiles."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "door installation columbus"
+ ],
+ "updated": "2026-12-19",
+ "draft_id": "d0af278cbf",
+ "source": "seo"
+}

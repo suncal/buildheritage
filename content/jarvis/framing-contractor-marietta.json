@@ -1,0 +1,45 @@
+{
+ "path": "/framing-contractor-marietta/",
+ "title": "Framing Contractor Marietta",
+ "h1": "Framing Contractor Marietta",
+ "description": "Build Heritage offers framing services in Marietta. You receive a free, written, itemized quote within one business day and can schedule the work after",
+ "html": "<h1>Framing Contractor Marietta</h1>\n<p>Build Heritage offers framing services in Marietta. You receive a free, written, itemized quote within one business day and can schedule the work after you approve it.</p>\n<h2>How framing works for a Marietta remodel</h2>\n<ol><li>Fill out the quote form or email info@buildheritage.org.</li><li>A licensed and insured Georgia framer visits the site, measures, and reviews your plans.</li><li>You receive a detailed quote the next business day.</li><li>After approval, the crew arrives on the agreed start date and frames walls, floors, or additions as specified.</li><li>The job finishes with clean‑up and a final walkthrough.</li></ol>\n<h2>What you get, costs and limits</h2>\n<ul><li><b>Service scope</b> – One of eight trades offered: framing, packing &amp; moving, painting, drywall, flooring &amp; vinyl, doors, window &amp; door trim, roofing &amp; tiles.</li><li><b>Pricing</b> – The 2026 cost guide lists typical ranges for related work (e.g., full roof replacement $9,000‑$20,000, whole‑home interior repaint $3,000‑$8,000). Framing quotes follow the same itemized format.</li><li><b>Budget tip</b> – Hold back 10‑15 % of the quoted amount for hidden issues, as recommended in the guide.</li><li><b>Response time</b> – Free written quote delivered within one business day.</li><li><b>Coverage area</b> – Serves Marietta and the greater metro Atlanta region.</li></ul>\n<h2>FAQ</h2>\n<p><b>How quickly can I get a quote?</b> Submit the online form or email us and you’ll receive a written, itemized quote by the next business day.</p>\n<p><b>Is Build Heritage licensed and insured?</b> Yes. All work is performed by a contractor who is licensed and insured in Georgia.</p>\n<p><b>What if I need additional trades after framing?</b> Build Heritage offers seven other trades, so you can coordinate painting, drywall, flooring, doors, windows, roofing, or moving through the same contractor.</p>\n<p><b>Do you work with property managers or HOAs?</b> Yes. Dedicated pages address apartments, HOAs, brokers and investors, and the same framing process applies.</p>\n<p><b>What should I budget for unexpected issues?</b> Add 10‑15 % to the quoted amount to cover hidden problems that may arise during construction.</p>\n<p>Ready to start your framing project in Marietta? <a href=\"/itemized-contractor-quote-atlanta/\">Request your free quote now</a>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly can I get a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Submit the online form or email us and you’ll receive a written, itemized quote by the next business day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Build Heritage licensed and insured?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All work is performed by a contractor who is licensed and insured in Georgia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need additional trades after framing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Build Heritage offers seven other trades, so you can coordinate painting, drywall, flooring, doors, windows, roofing, or moving through the same contractor."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "framing contractor marietta"
+ ],
+ "updated": "2026-12-23",
+ "draft_id": "dc202a463b",
+ "source": "seo"
+}

@@ -1,0 +1,45 @@
+{
+ "path": "/painting-contractor-columbus/",
+ "title": "Painting Contractor Columbus",
+ "h1": "Painting Contractor Columbus",
+ "description": "You need a reliable painting contractor in Columbus. Build Heritage delivers a free, itemized quote and a clear estimate for your interior or exterior",
+ "html": "<h1>Painting Contractor Columbus</h1>\n<p>You need a reliable painting contractor in Columbus. Build Heritage delivers a free, itemized quote and a clear estimate for your interior or exterior paint job.</p>\n<h2>How a Columbus paint job is handled</h2>\n<ol><li>Contact us through the quote form or email info@buildheritage.org.</li><li>We review your project and send a written, itemized quote within one business day.</li><li>Once approved, our licensed team schedules the work.</li><li>We finish the paint job, clean the site, and hand you a final invoice.</li></ol>\n<h2>What you get</h2>\n<ul><li>Licensed and insured work in Georgia.</li><li>Eight trades available, including painting, drywall, flooring, framing, doors, window &amp; door trim, roofing, and packing &amp; moving.</li><li>Free, written, itemized quotes.</li><li>Response within one business day.</li><li>Cost ranges from $3,000 to $8,000 for a whole‑home interior repaint, plus a 10‑15% reserve for hidden issues.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> How long does a typical interior paint job take? <b>Answer:</b> The duration depends on the size of the space, but we schedule and complete the work efficiently, ensuring minimal disruption.</p>\n<p><b>Question?</b> Do you offer exterior painting? <b>Answer:</b> Yes, we handle both interior and exterior painting jobs.</p>\n<p><b>Question?</b> What if I need a quick estimate? <b>Answer:</b> Submit the quote form or email us, and we’ll provide a written, itemized quote within one business day.</p>\n<p><a href=\"https://buildheritage.org/itemized-contractor-quote-atlanta/\">Get your free quote for painting in Columbus</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How long does a typical interior paint job take?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** The duration depends on the size of the space, but we schedule and complete the work efficiently, ensuring minimal disruption.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do you offer exterior painting?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** Yes, we handle both interior and exterior painting jobs.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "What if I need a quick estimate?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "painting contractor columbus"
+ ],
+ "updated": "2026-12-23",
+ "draft_id": "da3ba0fe6e",
+ "source": "seo"
+}

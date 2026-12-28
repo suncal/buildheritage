@@ -1,0 +1,45 @@
+{
+ "path": "/window-trim-contractor-atlanta/",
+ "title": "Window Trim Contractor Atlanta",
+ "h1": "Window Trim Contractor Atlanta",
+ "description": "Need new window trim? Build Heritage can install trim that looks great and lasts. Get a free, written, itemized quote in one business day.",
+ "html": "<h1>Window Trim Contractor Atlanta</h1>\n<p>Need new window trim? Build Heritage can install trim that looks great and lasts. Get a free, written, itemized quote in one business day.</p>\n<h2>Why Choose Build Heritage for Window Trim</h2>\n<ul><li><b>Eight trades</b>: We specialize in window &amp; door trim among other services.</li><li><b>Licensed and insured in Georgia</b>: You work with a contractor that meets state requirements.</li><li><b>Transparent pricing</b>: The 2026 cost guide shows whole‑home interior repaint projects range from $3,000 to $8,000.</li><li><b>Hold back 10‑15 %</b>: Keep a small reserve for hidden issues, as the guide recommends.</li></ul>\n<h2>How the Process Works</h2>\n<ol><li><b>Request a quote</b> – fill out the form or email info@buildheritage.org.</li><li><b>Receive an estimate</b> – we reply within one business day with a detailed, itemized quote.</li><li><b>Approve and schedule</b> – once you approve, we set a date for installation.</li><li><b>Installation</b> – our crew installs the trim, inspects the work, and signs off with you.</li></ol>\n<h2>Service Areas</h2>\n<p>We serve metro Atlanta and surrounding Georgia cities: Atlanta, Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<h2>FAQ</h2>\n<p><b>How quickly will I receive a quote?</b> You will get a written, itemized estimate within one business day after you submit the form or email.</p>\n<p><b>Is Build Heritage licensed and insured in Georgia?</b> Yes. All work is performed by a contractor that is licensed and insured in Georgia.</p>\n<p><b>Do you serve areas outside Atlanta?</b> Yes. Service areas include Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus.</p>\n<h2>Get a Free Quote</h2>\n<p>Ready to upgrade your windows with quality trim? Click the button below to start.</p>\n<p><a href=\"/services/window-door-trim.html\">Get a free quote</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How quickly will I receive a quote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will get a written, itemized estimate within one business day after you submit the form or email."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Build Heritage licensed and insured in Georgia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All work is performed by a contractor that is licensed and insured in Georgia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you serve areas outside Atlanta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Service areas include Marietta, Alpharetta, Roswell, Sandy Springs, Johns Creek, Duluth, Lawrenceville, Decatur, Smyrna, Kennesaw, Woodstock, Cumming, Gainesville, Athens, Augusta, Macon, Savannah, and Columbus."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "window trim contractor atlanta"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "d45d1d1422",
+ "source": "seo"
+}
